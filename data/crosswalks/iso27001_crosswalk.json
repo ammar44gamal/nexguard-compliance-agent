@@ -1,0 +1,69 @@
+{
+  "base_framework": "ISO 27001",
+  "mappings": {
+    "GDPR": {
+      "covered": [
+        { "target_control": "GDPR-Art32", "covered_by": "ISO-A.8.24", "note": "Encryption and cryptographic protection for data at rest and in transit." },
+        { "target_control": "GDPR-Art32", "covered_by": "ISO-A.5.15", "note": "Access control and least-privilege enforcement." },
+        { "target_control": "GDPR-Art33", "covered_by": "ISO-A.5.24", "note": "Incident management planning and escalation foundation." }
+      ],
+      "delta_gaps": [
+        "GDPR-Art5",
+        "GDPR-Art6",
+        "GDPR-Art25",
+        "GDPR-Art30",
+        "GDPR-Art35"
+      ]
+    },
+    "PCI DSS v4.0": {
+      "covered": [
+        { "target_control": "PCI-3.5", "covered_by": "ISO-A.8.24", "note": "Cryptographic key management and storage protection." },
+        { "target_control": "PCI-4.2", "covered_by": "ISO-A.8.24", "note": "Encryption in transit." },
+        { "target_control": "PCI-6.3", "covered_by": "ISO-A.8.8", "note": "Technical vulnerability management and patching." },
+        { "target_control": "PCI-10.2", "covered_by": "ISO-A.8.15", "note": "Event logging and tamper-resistant storage." }
+      ],
+      "delta_gaps": [
+        "PCI-1.2",
+        "PCI-8.4",
+        "PCI-11.3"
+      ]
+    },
+    "DORA": {
+      "covered": [
+        { "target_control": "DORA-Art5", "covered_by": "ISO-A.5.1", "note": "Management-approved security policies and governance." },
+        { "target_control": "DORA-Art9", "covered_by": "ISO-A.8.8", "note": "Vulnerability management and preventive controls." },
+        { "target_control": "DORA-Art11", "covered_by": "ISO-A.5.30", "note": "ICT readiness for business continuity." },
+        { "target_control": "DORA-Art17", "covered_by": "ISO-A.5.24", "note": "Incident management planning and response." }
+      ],
+      "delta_gaps": [
+        "DORA-Art6",
+        "DORA-Art19",
+        "DORA-Art24"
+      ]
+    },
+    "SOC 2": {
+      "covered": [
+        { "target_control": "SOC2-CC6.1", "covered_by": "ISO-A.5.15", "note": "Logical access security and least privilege." },
+        { "target_control": "SOC2-CC7.1", "covered_by": "ISO-A.8.8", "note": "System vulnerability monitoring." },
+        { "target_control": "SOC2-CC7.2", "covered_by": "ISO-A.8.15", "note": "Anomaly and event logging." },
+        { "target_control": "SOC2-CC7.3", "covered_by": "ISO-A.5.24", "note": "Security incident response." }
+      ],
+      "delta_gaps": [
+        "SOC2-CC3.2",
+        "SOC2-CC9.2"
+      ]
+    },
+    "EU CRA": {
+      "covered": [
+        { "target_control": "CRA-AnnexI-1", "covered_by": "ISO-A.8.25", "note": "Secure development lifecycle foundation." },
+        { "target_control": "CRA-AnnexI-2", "covered_by": "ISO-A.8.24", "note": "Cryptographic protection of data and commands." }
+      ],
+      "delta_gaps": [
+        "CRA-AnnexI-3",
+        "CRA-AnnexI-4",
+        "CRA-AnnexII-SBOM",
+        "CRA-Art14"
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pymupdf
+streamlit
+google-genai
+chromadb

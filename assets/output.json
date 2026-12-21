@@ -1,0 +1,104 @@
+{
+  "profile": {
+    "legalName": {
+      "value": "ammarrrrrrrrr",
+      "status": "provided"
+    },
+    "industry": {
+      "value": "Financial Services / Fintech",
+      "status": "provided"
+    },
+    "regions": {
+      "value": [
+        "Egypt",
+        "MENA"
+      ],
+      "status": "provided"
+    },
+    "employeeCount": {
+      "value": "1,000+",
+      "status": "provided"
+    },
+    "revenueBucket": {
+      "value": null,
+      "status": "unknown"
+    },
+    "dataTypes": {
+      "value": [
+        "PII (Customer / Employee)"
+      ],
+      "status": "provided"
+    },
+    "crossBorderTransfers": {
+      "value": true,
+      "status": "provided"
+    },
+    "certifications": {
+      "value": [
+        "Unknown",
+        "ISO/IEC 27001",
+        "PCI DSS"
+      ],
+      "status": "provided"
+    },
+    "hostingModel": {
+      "value": "Hybrid Cloud",
+      "status": "provided"
+    },
+    "networkBoundaries": {
+      "value": [
+        "Cloud VPC / Private Subnets"
+      ],
+      "status": "provided"
+    },
+    "processes": {
+      "value": null,
+      "status": "unknown"
+    },
+    "criticalAssets": {
+      "value": [
+        "Core API"
+      ],
+      "status": "provided"
+    },
+    "vendors": {
+      "value": [
+        "AWS"
+      ],
+      "status": "provided"
+    },
+    "controls": {
+      "value": [
+        {
+          "name": "Multi-Factor Authentication (MFA)",
+          "status": "Implemented"
+        },
+        {
+          "name": "Encryption at Rest & in Transit",
+          "status": "Implemented"
+        },
+        {
+          "name": "Vulnerability & Patch Management",
+          "status": "Implemented"
+        },
+        {
+          "name": "Centralized Logging & SIEM",
+          "status": "Partial"
+        },
+        {
+          "name": "Incident Response Plan",
+          "status": "Implemented"
+        },
+        {
+          "name": "Backup & Disaster Recovery",
+          "status": "Implemented"
+        }
+      ],
+      "status": "provided"
+    }
+  },
+  "informationGaps": [],
+  "documents": [],
+  "tenantBoundary": "Multi-tenant logical isolation",
+  "aiEgress": "Approved APIs only"
+}

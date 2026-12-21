@@ -1,0 +1,227 @@
+{
+  "company_profile": [
+    {
+      "key": "industry",
+      "label": "Industry",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "country_region",
+      "label": "Country / Region",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "employee_bucket",
+      "label": "Employee Count",
+      "type": "enum",
+      "options": ["<50", "50-249", "250+"],
+      "required": true
+    },
+    {
+      "key": "revenue_bucket",
+      "label": "Annual Revenue",
+      "type": "string",
+      "required": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "key": "geo_eu_eea",
+      "category": "Geography & Jurisdiction",
+      "text": "Do you operate in, sell to, or process data of individuals in the EU/EEA?",
+      "depends_on": null
+    },
+    {
+      "id": "Q2",
+      "key": "geo_egypt",
+      "category": "Geography & Jurisdiction",
+      "text": "Do you operate in Egypt or process personal data of individuals located in Egypt?",
+      "depends_on": null
+    },
+    {
+      "id": "Q3",
+      "key": "geo_us_ca_fed",
+      "category": "Geography & Jurisdiction",
+      "text": "Do you operate in the US, serve California residents, or contract with US Federal agencies?",
+      "depends_on": null
+    },
+    {
+      "id": "Q4",
+      "key": "geo_uk",
+      "category": "Geography & Jurisdiction",
+      "text": "Do you operate in or process personal data of individuals in the United Kingdom?",
+      "depends_on": null
+    },
+    {
+      "id": "Q5",
+      "key": "geo_cross_border",
+      "category": "Geography & Jurisdiction",
+      "text": "Do you transfer personal or regulated data across international borders?",
+      "depends_on": null
+    },
+    {
+      "id": "Q6",
+      "key": "data_pii",
+      "category": "Data Sensitivity & Industry",
+      "text": "Do you collect, store, or process Personally Identifiable Information (PII)?",
+      "depends_on": null
+    },
+    {
+      "id": "Q7",
+      "key": "data_payment_cards",
+      "category": "Data Sensitivity & Industry",
+      "text": "Do you store, process, or transmit payment cardholder data?",
+      "depends_on": null
+    },
+    {
+      "id": "Q8",
+      "key": "data_healthcare_biometric",
+      "category": "Data Sensitivity & Industry",
+      "text": "Do you process protected health information (PHI), medical records, or biometric data?",
+      "depends_on": null
+    },
+    {
+      "id": "Q9",
+      "key": "data_minors",
+      "category": "Data Sensitivity & Industry",
+      "text": "Are your products or services directed at or known to collect data from minors (under 13/16)?",
+      "depends_on": null
+    },
+    {
+      "id": "Q10",
+      "key": "data_finance_fintech",
+      "category": "Data Sensitivity & Industry",
+      "text": "Do you operate in banking, financial services, insurance, or fintech?",
+      "depends_on": null
+    },
+    {
+      "id": "Q11",
+      "key": "data_gov_critical_infra",
+      "category": "Data Sensitivity & Industry",
+      "text": "Do you serve government entities or operate in critical infrastructure sectors (energy, transport, telecom, health)?",
+      "depends_on": null
+    },
+    {
+      "id": "Q12",
+      "key": "biz_b2b_saas",
+      "category": "Business Model & Trust",
+      "text": "Are you a B2B SaaS or cloud service provider selling to enterprise customers?",
+      "depends_on": null
+    },
+    {
+      "id": "Q13",
+      "key": "biz_iso_need",
+      "category": "Business Model & Trust",
+      "text": "Do enterprise clients or RFPs require formal ISO security certification?",
+      "depends_on": null
+    },
+    {
+      "id": "Q14",
+      "key": "biz_data_processor",
+      "category": "Business Model & Trust",
+      "text": "Do you act as a data processor handling customer data on behalf of other organizations?",
+      "depends_on": null
+    },
+    {
+      "id": "Q15",
+      "key": "biz_50_plus_remote",
+      "category": "Business Model & Trust",
+      "text": "Do you have 50+ employees or a predominantly remote/distributed workforce?",
+      "depends_on": null
+    },
+    {
+      "id": "Q16",
+      "key": "biz_ai_automated_decisions",
+      "category": "Business Model & Trust",
+      "text": "Do you develop or deploy AI/ML systems that make or assist automated decisions?",
+      "depends_on": null
+    },
+    {
+      "id": "Q17",
+      "key": "arch_public_web_apis",
+      "category": "Software & Cloud Architecture",
+      "text": "Do you expose public-facing web applications or REST/GraphQL APIs?",
+      "depends_on": null
+    },
+    {
+      "id": "Q18",
+      "key": "arch_public_cloud",
+      "category": "Software & Cloud Architecture",
+      "text": "Is your infrastructure hosted on public cloud providers (AWS, Azure, GCP, etc.)?",
+      "depends_on": null
+    },
+    {
+      "id": "Q19",
+      "key": "arch_third_party_oss",
+      "category": "Software & Cloud Architecture",
+      "text": "Do your software products rely heavily on third-party libraries, open-source components, or CI/CD pipelines?",
+      "depends_on": null
+    },
+    {
+      "id": "Q20",
+      "key": "arch_mobile_app",
+      "category": "Software & Cloud Architecture",
+      "text": "Do you develop and distribute native or cross-platform mobile applications (iOS/Android)?",
+      "depends_on": null
+    },
+    {
+      "id": "Q21",
+      "key": "arch_strict_sla_dr",
+      "category": "Software & Cloud Architecture",
+      "text": "Do you have strict uptime SLAs, disaster recovery, or business continuity commitments?",
+      "depends_on": null
+    },
+    {
+      "id": "Q22",
+      "key": "hw_physical_iot_gate",
+      "category": "Hardware, IoT & OT",
+      "text": "Do you design, manufacture, or distribute physical hardware, embedded devices, or IoT/OT products?",
+      "depends_on": null
+    },
+    {
+      "id": "Q23",
+      "key": "hw_eu_sale",
+      "category": "Hardware, IoT & OT",
+      "text": "Are your hardware or connected digital products sold or placed on the market in the EU?",
+      "depends_on": { "question_id": "Q22", "value": true }
+    },
+    {
+      "id": "Q24",
+      "key": "hw_network_wireless",
+      "category": "Hardware, IoT & OT",
+      "text": "Do your devices include network interfaces or wireless connectivity (Wi-Fi, BLE, cellular, Ethernet)?",
+      "depends_on": { "question_id": "Q22", "value": true }
+    },
+    {
+      "id": "Q25",
+      "key": "hw_industrial_ot",
+      "category": "Hardware, IoT & OT",
+      "text": "Are your devices used in industrial automation, ICS/SCADA, or operational technology (OT) environments?",
+      "depends_on": { "question_id": "Q22", "value": true }
+    },
+    {
+      "id": "Q26",
+      "key": "hw_ota_firmware",
+      "category": "Hardware, IoT & OT",
+      "text": "Do your devices support firmware updates or over-the-air (OTA) patching?",
+      "depends_on": { "question_id": "Q22", "value": true }
+    },
+    {
+      "id": "Q27",
+      "key": "hw_physical_port_access",
+      "category": "Hardware, IoT & OT",
+      "text": "Are devices deployed in physically accessible environments with exposed debug/hardware ports (USB, JTAG, UART)?",
+      "depends_on": { "question_id": "Q22", "value": true }
+    },
+    {
+      "id": "Q28",
+      "key": "hw_automotive",
+      "category": "Hardware, IoT & OT",
+      "text": "Are your hardware or embedded systems used in automotive or connected vehicle applications?",
+      "depends_on": { "question_id": "Q22", "value": true }
+    }
+  ]
+}

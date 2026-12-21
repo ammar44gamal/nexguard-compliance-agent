@@ -1,0 +1,14 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Uploads & Vector DB
+*.pdf
+data/chroma_db/
+chroma_db/

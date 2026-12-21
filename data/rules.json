@@ -1,0 +1,157 @@
+{
+  "GDPR": {
+    "priority": "mandatory",
+    "category": "privacy",
+    "triggers": [
+      "geo_eu_eea",
+      "geo_cross_border",
+      "data_pii",
+      "employee_bucket:50-249",
+      "employee_bucket:250+"
+    ],
+    "reason_template": "Processes EU/EEA personal data; GDPR Art. 30 record-keeping applies broadly if 250+ employees or non-occasional/sensitive processing."
+  },
+  "Egypt PDPL Law 151": {
+    "priority": "mandatory",
+    "category": "privacy",
+    "triggers": ["geo_egypt", "data_pii"],
+    "reason_template": "Operates in Egypt or processes personal data of individuals in Egypt."
+  },
+  "CCPA/CPRA": {
+    "priority": "mandatory",
+    "category": "privacy",
+    "triggers": ["geo_us_ca_fed", "data_pii"],
+    "reason_template": "Serves US/California residents and processes personal information."
+  },
+  "FedRAMP": {
+    "priority": "mandatory",
+    "category": "governance",
+    "triggers": ["geo_us_ca_fed", "data_gov_critical_infra", "arch_public_cloud"],
+    "reason_template": "Provides cloud services to US Federal agencies or government workloads."
+  },
+  "UK GDPR": {
+    "priority": "mandatory",
+    "category": "privacy",
+    "triggers": ["geo_uk", "data_pii"],
+    "reason_template": "Operates in or processes personal data of individuals in the United Kingdom."
+  },
+  "PCI DSS v4.0": {
+    "priority": "mandatory",
+    "category": "software",
+    "triggers": ["data_payment_cards"],
+    "reason_template": "Stores, processes, or transmits payment cardholder data."
+  },
+  "HIPAA": {
+    "priority": "mandatory",
+    "category": "privacy",
+    "triggers": ["data_healthcare_biometric", "geo_us_ca_fed"],
+    "reason_template": "Processes protected health information (PHI) or medical records in US healthcare."
+  },
+  "COPPA": {
+    "priority": "mandatory",
+    "category": "privacy",
+    "triggers": ["data_minors"],
+    "reason_template": "Collects or processes personal data from minors."
+  },
+  "DORA": {
+    "priority": "mandatory",
+    "category": "governance",
+    "triggers": ["data_finance_fintech", "geo_eu_eea"],
+    "reason_template": "Operates in EU financial/fintech services requiring digital operational resilience."
+  },
+  "NIS2": {
+    "priority": "mandatory",
+    "category": "governance",
+    "triggers": [
+      "geo_eu_eea",
+      "data_gov_critical_infra",
+      "employee_bucket:50-249",
+      "employee_bucket:250+"
+    ],
+    "reason_template": "EU critical/important entity meeting the >=50 employees threshold under NIS2."
+  },
+  "NIST SP 800-53": {
+    "priority": "recommended",
+    "category": "governance",
+    "triggers": ["data_gov_critical_infra", "geo_us_ca_fed"],
+    "reason_template": "Comprehensive federal and critical-infrastructure security and privacy control baseline."
+  },
+  "SOC 2": {
+    "priority": "recommended",
+    "category": "governance",
+    "triggers": ["biz_b2b_saas", "biz_data_processor"],
+    "reason_template": "B2B SaaS or data processor requiring customer trust assurance."
+  },
+  "ISO 27001": {
+    "priority": "recommended",
+    "category": "governance",
+    "triggers": ["biz_iso_need", "biz_b2b_saas", "biz_50_plus_remote"],
+    "reason_template": "Enterprise clients require formal ISMS certification or structured security governance."
+  },
+  "ISO 42001 / EU AI Act": {
+    "priority": "mandatory",
+    "category": "governance",
+    "triggers": ["biz_ai_automated_decisions", "geo_eu_eea"],
+    "reason_template": "Deploys AI/ML systems for automated decisions, triggering AI governance and EU AI Act obligations."
+  },
+  "OWASP Top 10/ASVS": {
+    "priority": "recommended",
+    "category": "software",
+    "triggers": ["arch_public_web_apis"],
+    "reason_template": "Exposes public-facing web applications or APIs requiring application security verification."
+  },
+  "OWASP MASVS": {
+    "priority": "recommended",
+    "category": "software",
+    "triggers": ["arch_mobile_app"],
+    "reason_template": "Develops and distributes mobile applications requiring mobile security verification."
+  },
+  "CSA STAR": {
+    "priority": "recommended",
+    "category": "software",
+    "triggers": ["arch_public_cloud", "biz_b2b_saas"],
+    "reason_template": "Public cloud SaaS provider benefiting from cloud security assurance."
+  },
+  "NIST SSDF": {
+    "priority": "recommended",
+    "category": "software",
+    "triggers": ["arch_third_party_oss"],
+    "reason_template": "Relies on third-party/OSS components and CI/CD pipelines requiring secure software development practices."
+  },
+  "ISO 22301": {
+    "priority": "recommended",
+    "category": "governance",
+    "triggers": ["arch_strict_sla_dr"],
+    "reason_template": "Strict uptime SLAs and disaster recovery commitments align with business continuity management."
+  },
+  "EU CRA": {
+    "priority": "mandatory",
+    "category": "hardware",
+    "triggers": ["hw_physical_iot_gate", "hw_eu_sale"],
+    "reason_template": "Places hardware or connected digital products on the EU market under the Cyber Resilience Act."
+  },
+  "NISTIR 8259": {
+    "priority": "recommended",
+    "category": "hardware",
+    "triggers": ["hw_physical_iot_gate", "hw_network_wireless", "hw_ota_firmware"],
+    "reason_template": "IoT device manufacturer needing foundational cybersecurity capabilities and OTA update controls."
+  },
+  "ETSI EN 303 645": {
+    "priority": "recommended",
+    "category": "hardware",
+    "triggers": ["hw_physical_iot_gate", "hw_network_wireless", "hw_physical_port_access"],
+    "reason_template": "Consumer/connected IoT device with network interfaces and physical ports."
+  },
+  "IEC 62443": {
+    "priority": "mandatory",
+    "category": "hardware",
+    "triggers": ["hw_physical_iot_gate", "hw_industrial_ot"],
+    "reason_template": "Hardware/devices deployed in industrial automation or OT/ICS environments."
+  },
+  "ISO/SAE 21434": {
+    "priority": "mandatory",
+    "category": "hardware",
+    "triggers": ["hw_physical_iot_gate", "hw_automotive"],
+    "reason_template": "Hardware or embedded systems used in automotive or connected vehicle applications."
+  }
+}
